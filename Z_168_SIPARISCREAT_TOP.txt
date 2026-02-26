@@ -1,0 +1,13 @@
+CLASS lcl_class DEFINITION DEFERRED.
+
+DATA: go_main      TYPE REF TO lcl_class, "objeler
+      go_grid      TYPE REF TO cl_gui_alv_grid,
+      go_container TYPE REF TO cl_gui_custom_container,
+      gt_fcat      TYPE lvc_t_fcat,
+      gs_layout    TYPE lvc_s_layo,
+      gt_alvtable  TYPE TABLE OF Z168_SPRS_ALV_STRUCTURE,
+      gs_alvtable  TYPE Z168_SPRS_ALV_STRUCTURE,
+      " otomatik screenden erişim gelir buraya
+      gv_vbeln     TYPE Z_168_VBELN_DE, " sipariş no temizleye basılınca silinecekler
+      gv_matnr     TYPE matnr, "malzeme no
+      gv_labst     TYPE Z_178_LABST_DE. "miktar

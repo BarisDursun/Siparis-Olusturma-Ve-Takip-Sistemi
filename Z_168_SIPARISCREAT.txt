@@ -1,0 +1,9 @@
+REPORT Z_168_SIPARISCREAT.
+
+INCLUDE: Z_168_SIPARISCREAT_TOP,
+         Z_168_SIPARISCREAT_cls,
+         Z_168_SIPARISCREAT_mdl.
+
+START-OF-SELECTION.
+  CREATE OBJECT go_main.
+  go_main->start_screen( ).
